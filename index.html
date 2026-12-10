@@ -1,133 +1,485 @@
-<!doctype html>
-<html lang="ru">
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ералы Тлеуханов — AI Engineer (Python)</title>
-  <meta name="description" content="Ералы Тлеуханов, AI/ML студент из Астаны. Python, бэкенд, LLM-интеграции, RAG и тесты. Открыт к стажировкам и junior-позициям.">
-  <meta property="og:title" content="Ералы Тлеуханов — AI Engineer (Python)">
-  <meta property="og:description" content="Довожу AI-фичи до продакшена: бэкенд, LLM-интеграции, RAG, тесты. Проекты и опыт.">
+  <title>Yeraly Tleukhanov — AI Engineer (Python)</title>
+  <meta name="description" content="AI engineer building LLM-backed backends and shipping them: FastAPI, PostgreSQL, RAG, classification models, automated pipelines and tests.">
+  <meta name="author" content="Yeraly Tleukhanov">
+  <meta property="og:title" content="Yeraly Tleukhanov — AI Engineer (Python)">
+  <meta property="og:description" content="FastAPI backends, RAG with citations, moderation models and a chess federation automated end to end.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="style.css">
+  <meta property="og:url" content="https://tleukhanov.me/">
+  <meta property="og:image" content="https://tleukhanov.me/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tleukhanov.me/og.jpg">
+  <meta name="theme-color" content="#f2ecdf" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10150e" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://tleukhanov.me/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=20261210c">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark" || saved === "light") document.documentElement.dataset.theme = saved;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
-<header class="site-header">
-  <div class="site-container header-inner">
-    <a href="#top" class="wordmark"><span>✳</span> tleukhanov<span>.</span></a>
-    <nav class="navigation" aria-label="Навигация">
-      <a href="#experience">Опыт</a><a href="#projects">Проекты</a><a href="#stack">Стек</a><a href="#contact">Контакты</a>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top">
+      <span class="brand-badge" aria-hidden="true">♞</span>
+      <span class="brand-name">tleukhanov<small>AI engineer</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#case">Case study</a>
+      <a href="#experience">Experience</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <span class="header-availability">Открыт к предложениям</span>
+    <div class="topbar-right">
+      <span class="status"><span class="status-dot"></span>Open to junior roles</span>
+      <button type="button" class="theme-toggle" data-theme-toggle title="Switch theme">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="sr-only">Switch to dark theme</span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main>
-  <section class="hero site-container" id="top">
+<main id="main">
+  <section class="hero" id="top">
     <div class="hero-copy">
-      <div class="eyebrow">AI / ML студент · 17 лет</div>
-      <h1>Ералы<span>Тлеуханов<span class="name-dot">.</span></span></h1>
-      <p class="hero-role"><span id="typed"></span><span class="caret">▍</span></p>
-      <p class="hero-description">Довожу AI-фичи до продакшена:<br>бэкенд, LLM-интеграции, RAG, тесты</p>
-      <div class="hero-links">
+      <p class="eyebrow">AI engineer · Astana, Kazakhstan</p>
+      <h1>Yeraly<br>Tleukhanov<span class="dot">.</span></h1>
+      <p class="hero-role">I build LLM-backed backends and ship them.</p>
+      <p class="hero-text">
+        FastAPI services, retrieval with citations, classification models and pipelines
+        that run end to end. Every project below ships with tests, CI and an honest
+        account of what it does not do yet.
+      </p>
+      <div class="hero-actions">
         <a class="btn btn-primary" href="https://github.com/Tleukhanov" target="_blank" rel="noopener">GitHub ↗</a>
         <a class="btn" href="https://t.me/Napaleonwww" target="_blank" rel="noopener">Telegram</a>
         <a class="btn" href="mailto:tleukhanov0409@mail.ru">Email</a>
       </div>
-      <div class="hero-meta"><span>📍 Astana, Kazakhstan</span><span>🎓 AI / ML студент</span></div>
+      <dl class="facts">
+        <div><dt>Public repos</dt><dd>6</dd></div>
+        <div><dt>Tests verified</dt><dd id="facts-tests">3,600+</dd></div>
+        <div><dt>Live demos</dt><dd>5</dd></div>
+      </dl>
     </div>
-    <figure class="hero-photo"><img src="photo.jpg" alt="Ералы Тлеуханов за шахматной доской на турнире"></figure>
+    <figure class="hero-photo">
+      <img src="photo.jpg" width="744" height="930" alt="Yeraly Tleukhanov at a chess tournament" fetchpriority="high">
+      <figcaption>Astana · chess club</figcaption>
+    </figure>
   </section>
 
-  <section class="section site-container" id="experience">
-    <div class="section-heading"><h2><span class="section-number">01 /</span>Опыт</h2></div>
-    <div class="exp-grid">
-      <div class="exp-company">
-        <h3>TeenFreelance</h3>
-        <p>Backend + ML · стартап</p>
-        <span class="badge badge-good">прод</span>
+  <section class="section" id="work">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">01 / Selected work</p>
+        <h2>Things built, tested <em>and</em> shipped</h2>
+        <p class="section-lead">Public repositories, ordered by how much of the stack they cover. Private work follows below.</p>
+      </header>
+
+      <div class="work-grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="card-mark">♜</span>
+            <span class="tag tag-green">761 tests</span>
+          </div>
+          <h3>AdaptENG</h3>
+          <p>
+            An AI English tutor: adaptive lessons, A1–C1 placement, voice loop with STT/TTS,
+            grammar RAG over 54 rules with citations and honest refusals, SM-2 spaced repetition.
+            A provider factory switches between seven OpenAI-compatible presets:
+            DeepSeek, OpenAI, Gemini, Groq, Mistral, OpenRouter and Ollama.
+          </p>
+          <dl class="card-metrics">
+            <div><dt>Test suite</dt><dd>761</dd></div>
+            <div><dt>Grammar rules</dt><dd>54</dd></div>
+            <div><dt>LLM presets</dt><dd>7</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>Python</li><li>FastAPI</li><li>aiogram</li><li>Next.js</li><li>PostgreSQL</li><li>RAG</li>
+          </ul>
+          <a class="card-link" href="https://github.com/Tleukhanov/AdaptENG" target="_blank" rel="noopener">Repository ↗</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-mark">♝</span>
+            <span class="tag tag-green">230 tests</span>
+          </div>
+          <h3>Fair_Play_Detector</h3>
+          <p>
+            Probabilistic analysis of Lichess games for machine-like play. Group-aware splits by
+            player, calibrated probabilities, ROC-AUC / PR-AUC / recall@1%FPR / Brier, a fail-closed
+            data-quality gate and a sha256 dataset hash. The README documents my own leakage bug.
+          </p>
+          <dl class="card-metrics">
+            <div><dt>Test suite</dt><dd>230</dd></div>
+            <div><dt>Split policy</dt><dd>By player</dd></div>
+            <div><dt>Calibration</dt><dd>Yes</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>FastAPI</li><li>scikit-learn</li><li>XGBoost</li><li>ONNX</li><li>Alembic</li>
+          </ul>
+          <a class="card-link" href="https://github.com/Tleukhanov/Fair_Play_Detector" target="_blank" rel="noopener">Repository ↗</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-mark">✦</span>
+            <span class="tag tag-green">46 tests</span>
+          </div>
+          <h3>message-classifier</h3>
+          <p>
+            Multi-label moderation for English text: spam, threat, manipulation, abuse or ham.
+            TF-IDF with per-category thresholds, grounded LLM explanations, weekly retraining through
+            GitHub Actions. The weak <code>manipulation</code> category is reported as weak, not hidden.
+          </p>
+          <dl class="card-metrics">
+            <div><dt>Labels</dt><dd>4 + ham</dd></div>
+            <div><dt>Test suite</dt><dd>46</dd></div>
+            <div><dt>Retraining</dt><dd>Weekly</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>scikit-learn</li><li>TF-IDF</li><li>FastAPI</li><li>LLM explanations</li><li>CI/CD</li>
+          </ul>
+          <a class="card-link" href="https://github.com/Tleukhanov/message-classifier" target="_blank" rel="noopener">Repository ↗</a>
+        </article>
+
+        <article class="card card-feature">
+          <div class="card-top">
+            <span class="card-mark">♞</span>
+            <span class="tag tag-brass">Real event</span>
+          </div>
+          <h3>Chess federation automation</h3>
+          <p>
+            Tournaments scheduled through the Lichess API, a registration site, Telegram moderation,
+            an automated start list, results, analytics and posters generated from the database.
+            The December event ran end to end: 103 applications, 81 players, 406 games.
+          </p>
+          <dl class="card-metrics">
+            <div><dt>Applications</dt><dd>103</dd></div>
+            <div><dt>Players</dt><dd>81</dd></div>
+            <div><dt>Games</dt><dd>406</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>FastAPI</li><li>Lichess API</li><li>Telegram</li><li>WhatsApp</li><li>PostgreSQL</li>
+          </ul>
+          <a class="card-link" href="#case">Read the case study →</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-mark">♟</span>
+            <span class="tag tag-green">927 tests</span>
+          </div>
+          <h3>Tactic Battle</h3>
+          <p>
+            A Napoleonic top-down tactical game in Pygame: A* pathfinding over terrain, type-advantage
+            combat, village capture, four handcrafted missions and a world map with diplomacy.
+          </p>
+          <dl class="card-metrics">
+            <div><dt>Test suite</dt><dd>927</dd></div>
+            <div><dt>Campaign missions</dt><dd>4</dd></div>
+            <div><dt>Engine</dt><dd>Pygame</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>Python</li><li>Pygame</li><li>A*</li><li>Game AI</li>
+          </ul>
+          <a class="card-link" href="https://github.com/Tleukhanov/TacticBatle" target="_blank" rel="noopener">Repository ↗</a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-mark">▶</span>
+            <span class="tag">39k lines</span>
+          </div>
+          <h3>shorts-factory</h3>
+          <p>
+            A multi-channel short-video pipeline on top of an MIT-licensed clipper: chess module from
+            PGN to the decisive move and a rendered board, stock mode without third-party footage,
+            local Piper TTS, a compliance gate, retention reports and TikTok publishing.
+          </p>
+          <dl class="card-metrics">
+            <div><dt>Files</dt><dd>159</dd></div>
+            <div><dt>Test files</dt><dd>75</dd></div>
+            <div><dt>Lines</dt><dd>~39k</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>FFmpeg</li><li>faster-whisper</li><li>Stockfish</li><li>Piper TTS</li><li>systemd</li>
+          </ul>
+          <a class="card-link" href="https://github.com/Tleukhanov/shorts-factory" target="_blank" rel="noopener">Repository ↗</a>
+        </article>
       </div>
-      <div class="exp-list">
-        <div class="exp-item"><span class="check">✓</span><span><strong>ML-модерация ТЗ</strong> — TF-IDF + LogReg, 3 класса, ROC-AUC 0.90 / 0.80 на синтетическом датасете</span></div>
-        <div class="exp-item"><span class="check">✓</span><span>Синтетический датасет: бенчмарк генераторов, поиск mode collapse</span></div>
-        <div class="exp-item"><span class="check">✓</span><span>LLM-эндпоинт для улучшения текста</span></div>
-        <div class="exp-item"><span class="check">✓</span><span>Рекомендательный движок (backend)</span></div>
-        <div class="exp-item"><span class="check">✓</span><span><strong>3 IDOR-уязвимости</strong> устранены</span></div>
-        <div class="exp-item"><span class="check">✓</span><span><strong>65 pytest-тестов</strong> и CI</span></div>
-        <div class="exp-item"><span class="check">✓</span><span>Документация API для фронтенда</span></div>
+    </div>
+  </section>
+
+  <section class="section section-case" id="case">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">02 / Case study</p>
+        <h2>A chess federation, automated <em>end to end</em></h2>
+        <p class="section-lead">
+          The regional federation needed tournament operations without a full-time operator.
+          I built the site and the pipeline behind it, then ran the December open blitz event on it.
+        </p>
+      </header>
+
+      <div class="case-grid">
+        <div class="case-body">
+          <dl class="case-metrics">
+            <div><dt>Applications</dt><dd>103</dd></div>
+            <div><dt>Players</dt><dd>81</dd></div>
+            <div><dt>Games</dt><dd>406</dd></div>
+            <div><dt>Prize fund</dt><dd>60,000 ₸</dd></div>
+            <div><dt>Rounds</dt><dd>11</dd></div>
+            <div><dt>Prize places</dt><dd>8</dd></div>
+          </dl>
+
+          <ol class="flow">
+            <li><span>01</span>Lichess Swiss created on schedule through the API</li>
+            <li><span>02</span>Registration form pulls blitz rating and game count live</li>
+            <li><span>03</span>Telegram moderation: approve, reject, or reopen with a reason</li>
+            <li><span>04</span>Start list built from approved players only, sorted by rating → category → name</li>
+            <li><span>05</span>Results imported, monthly archive and club activity tiers updated</li>
+            <li><span>06</span>Stats and prize posters generated from the database</li>
+          </ol>
+
+          <ul class="case-points">
+            <li>The 100-blitz-game rule is checked automatically; flagged players get a Lichess message referencing the tournament rules.</li>
+            <li>Phone numbers and FIDE IDs stay in the database and are never exposed by the public API.</li>
+            <li>WhatsApp bot answers tournament questions in Russian and Kazakh with RAG and escalates the rest.</li>
+            <li>Push to <code>main</code> deploys to Heroku through GitHub Actions.</li>
+          </ul>
+
+          <div class="case-actions">
+            <a class="btn btn-primary" href="https://chess-abay-online-384c3a381705.herokuapp.com/" target="_blank" rel="noopener">Live site ↗</a>
+            <a class="btn" href="https://github.com/Tleukhanov/lichess_auto_ai" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </div>
+
+        <figure class="case-figure">
+          <picture>
+            <source srcset="federation-2026-12.webp" type="image/webp">
+            <img src="federation-2026-12.jpg" width="1080" height="1350" loading="lazy"
+                 alt="Tournament in numbers: 103 approved applications, 81 players, 406 games, rating, age and region breakdowns.">
+          </picture>
+          <figcaption>Generated from the event database · 6 December 2026</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <section class="section site-container" id="projects">
-    <div class="section-heading"><h2><span class="section-number">02 /</span>Проекты</h2></div>
-    <div class="project-grid">
-      <article class="project-card">
-        <div class="project-top"><span class="project-icon">💬</span><a class="project-arrow" href="https://github.com/Tleukhanov/AdaptENG" target="_blank" rel="noopener" aria-label="GitHub: AdaptENG">↗</a></div>
-        <h3>AdaptENG</h3>
-        <p>Персональный AI-репетитор английского: адаптивные уроки, диагностика уровня A1–C1, голосовой цикл STT/TTS, RAG по грамматике (54 правила) с цитатами, SRS по SM-2, 489 тестов и CI с Postgres. Есть web-версия: FastAPI + Next.js.</p>
-        <div class="tags"><span>Python</span><span>FastAPI</span><span>RAG</span><span>Next.js</span><span>PostgreSQL</span></div>
-        <a class="project-link" href="https://github.com/Tleukhanov/AdaptENG" target="_blank" rel="noopener">Смотреть на GitHub ↗</a>
-      </article>
-      <article class="project-card">
-        <div class="project-top"><span class="project-icon">🏆</span><a class="project-arrow" href="https://github.com/Tleukhanov/lichess_auto_ai" target="_blank" rel="noopener" aria-label="GitHub: lichess_auto_ai">↗</a></div>
-        <h3>Chess federation automation</h3>
-        <p>Турниры Lichess по расписанию. WhatsApp-бот: анонсы, RAG FAQ на RU/KK и эскалация. База данных для аналитики и дашборд.</p>
-        <div class="tags"><span>Python</span><span>Lichess API</span><span>WhatsApp</span><span>SQLite</span></div>
-        <a class="project-link" href="https://github.com/Tleukhanov/lichess_auto_ai" target="_blank" rel="noopener">Смотреть на GitHub ↗</a>
-      </article>
-      <article class="project-card">
-        <div class="project-top"><span class="project-icon">🏛️</span><a class="project-arrow" href="https://github.com/Tleukhanov/chess_trainig_app" target="_blank" rel="noopener" aria-label="GitHub: chess_trainig_app">↗</a></div>
-        <h3>chess_trainig_app</h3>
-        <p>Персональный шахматный тренер: партии с Lichess, анализ Stockfish, объяснение ошибок через LLM, дебютный репертуар и дрели из собственных зевков. Инференс нейросети Maia-2 через ONNX с ручным энкодером доски. 741 тест.</p>
-        <div class="tags"><span>Python</span><span>FastAPI</span><span>ONNX</span><span>Stockfish</span><span>LLM</span></div>
-        <a class="project-link" href="https://github.com/Tleukhanov/chess_trainig_app" target="_blank" rel="noopener">Смотреть на GitHub ↗</a>
-      </article>
-      <article class="project-card">
-        <div class="project-top"><span class="project-icon">🎬</span><a class="project-arrow" href="https://github.com/Tleukhanov/shorts-factory" target="_blank" rel="noopener" aria-label="GitHub: shorts-factory">↗</a></div>
-        <h3>shorts-factory</h3>
-        <p>Фабрика коротких видео поверх открытого пайплайна shorts-clipper (MIT). Моя часть — 159 файлов / ~39 400 строк, включая 75 файлов тестов: шахматный модуль (PGN → решающий ход → отрисовка доски, Stockfish с честным фолбэком), stock-режим без чужого видео, локальный Piper TTS, compliance gate, отчёты по удержанию с грейдами A/B/C/D.</p>
-        <div class="tags"><span>Python</span><span>FFmpeg</span><span>Stockfish</span><span>Piper TTS</span><span>systemd</span></div>
-        <a class="project-link" href="https://github.com/Tleukhanov/shorts-factory" target="_blank" rel="noopener">Смотреть на GitHub ↗</a>
-      </article>
-      <article class="project-card">
-        <div class="project-top"><span class="project-icon">🛡️</span><a class="project-arrow" href="https://github.com/Tleukhanov/Fair_Play_Detector" target="_blank" rel="noopener" aria-label="GitHub: Fair_Play_Detector">↗</a></div>
-        <h3>Fair_Play_Detector</h3>
-        <p>Сервис вероятностного анализа партий Lichess на признаки машиноподобной игры. Group-aware сплиты по игроку, калибровка вероятностей, PR-AUC и recall@1%FPR, fail-closed гейт качества данных.</p>
-        <div class="tags"><span>Python</span><span>FastAPI</span><span>scikit-learn</span><span>XGBoost</span></div>
-        <a class="project-link" href="https://github.com/Tleukhanov/Fair_Play_Detector" target="_blank" rel="noopener">Смотреть на GitHub ↗</a>
-      </article>
-      <article class="project-card">
-        <div class="project-top"><span class="project-icon">💻</span><span class="badge badge-neutral">🔒 Private repo — доступ по запросу</span></div>
-        <h3>TeenFreelance</h3>
-        <p>Бэкенд и ML для стартапа фриланс-платформы: классификатор модерации ТЗ (TF-IDF + LogReg, 3 класса), синтетический датасет с бенчмарком генераторов, LLM-улучшение текстов, рекомендательный движок, безопасность API и тесты.</p>
-        <div class="tags"><span>FastAPI</span><span>ML</span><span>pytest</span><span>CI</span></div>
-        <a class="project-link" href="https://github.com/Tleukhanov" target="_blank" rel="noopener">GitHub · запросить доступ ↗</a>
-        <p class="private-note">Код приватный (стартап), покажу доступ и расскажу на собесе</p>
-      </article>
+  <section class="section" id="private">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">03 / Private work</p>
+        <h2>Code I can show <em>on request</em></h2>
+        <p class="section-lead">Commercial and personal repositories that stay private. Walkthroughs and access on a call.</p>
+      </header>
+
+      <div class="private-grid">
+        <article class="card card-private">
+          <div class="card-top">
+            <span class="card-mark">🔒</span>
+            <span class="tag tag-muted">Startup</span>
+          </div>
+          <h3>TeenFreelance</h3>
+          <p class="card-sub">Backend + ML engineer · 2026</p>
+          <p>
+            Backend and ML for a freelance platform: a recommendation engine for matching contractors,
+            a moderation classifier for job posts (TF-IDF + logistic regression, 3 classes), a synthetic
+            dataset with a generator benchmark, an LLM endpoint that rewrites briefs, and 65 tests with CI.
+          </p>
+          <ul class="case-points case-points-tight">
+            <li>ROC-AUC 0.90 on CV / 0.80 on test — deliberately not shipped to production without real data.</li>
+            <li>Found and fixed three IDOR vulnerabilities; wrote the API contract for the frontend.</li>
+            <li>Diagnosed shortcut learning: the model learned contact position, not meaning (0.70 vs 0.12).</li>
+          </ul>
+          <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>scikit-learn</li><li>pytest</li><li>CI</li></ul>
+          <a class="card-link" href="mailto:tleukhanov0409@mail.ru?subject=Access%20request%20%E2%80%94%20TeenFreelance">Request access ↗</a>
+        </article>
+
+        <article class="card card-private">
+          <div class="card-top">
+            <span class="card-mark">🔒</span>
+            <span class="tag tag-muted">Personal</span>
+          </div>
+          <h3>chess_trainig_app</h3>
+          <p class="card-sub">Personal chess coach · 1,721 tests</p>
+          <p>
+            Lichess games in, Stockfish analysis out, mistakes explained by an LLM, an opening repertoire
+            and drills built from your own blunders. Maia-2 inference runs through ONNX with a hand-written
+            board encoder, black-to-move mirroring and legal-move masking.
+          </p>
+          <ul class="case-points case-points-tight">
+            <li>18-plane encoder, lazy model loading under a 512 MB limit.</li>
+            <li>1,721 tests collected and passing at the last check.</li>
+          </ul>
+          <ul class="tags"><li>FastAPI</li><li>python-chess</li><li>Stockfish</li><li>ONNX Runtime</li><li>PostgreSQL</li></ul>
+          <a class="card-link" href="mailto:tleukhanov0409@mail.ru?subject=Access%20request%20%E2%80%94%20chess_trainig_app">Request access ↗</a>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="section site-container" id="stack">
-    <div class="section-heading"><h2><span class="section-number">03 /</span>Стек</h2></div>
-    <div class="stack-list">
-      <span class="core">Python</span><span class="core">FastAPI</span><span class="core">PostgreSQL</span><span>REST API</span><span>pytest</span><span>Docker</span><span>Git</span><span>OpenAI-compatible APIs</span><span>LLM</span><span>RAG</span><span>Prompt Engineering</span><span>scikit-learn</span><span>XGBoost</span><span>CatBoost</span><span>Random Forest</span><span>TF-IDF</span><span>LogReg</span><span>Feature Engineering</span><span>MLOps</span><span>CI</span>
+  <section class="section" id="experience">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">04 / Experience</p>
+        <h2>Where the models met <em>users</em></h2>
+      </header>
+
+      <div class="exp-grid">
+        <div class="exp-side">
+          <h3>TeenFreelance</h3>
+          <p>Backend + ML engineer</p>
+          <p class="exp-period">2026 · startup</p>
+          <span class="tag tag-green">Shipped</span>
+        </div>
+        <ul class="exp-list">
+          <li><strong>Moderation classifier.</strong> TF-IDF + logistic regression over three classes, built to filter briefs that try to move deals off-platform.</li>
+          <li><strong>Synthetic dataset.</strong> 132 / 116 / 115 balanced classes, 0% train–test overlap, six generator test sets and 14 hand-written red-flag cases.</li>
+          <li><strong>Generator benchmark.</strong> Kimi collapsed into repetitive text; the finding changed how the dataset was built.</li>
+          <li><strong>Shortcut learning.</strong> Measured contact position — median 0.70 in moderation texts versus 0.12 in legitimate ones — and fixed the feature leak.</li>
+          <li><strong>Recommendation engine.</strong> Backend ranking of candidates by match percentage for the platform's core flow.</li>
+          <li><strong>Security and docs.</strong> Three IDOR fixes, API documentation for the frontend, feature branches and pull requests.</li>
+          <li><strong>Tests.</strong> 65 pytest tests and CI before every merge.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="demos">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">05 / Live demos</p>
+        <h2>Open it in a browser</h2>
+        <p class="section-lead">Smaller projects, all running on GitHub Pages or Heroku. No installs.</p>
+      </header>
+
+      <ul class="demo-list">
+        <li>
+          <a href="https://chess-abay-online-384c3a381705.herokuapp.com/" target="_blank" rel="noopener">
+            <span class="demo-name">Chess federation</span>
+            <span class="demo-desc">Registration, start lists, results and analytics for a regional federation</span>
+            <span class="demo-meta">FastAPI · Heroku</span>
+            <span class="demo-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://tleukhanov.me/beknur_ai/" target="_blank" rel="noopener">
+            <span class="demo-name">Er Tostik</span>
+            <span class="demo-desc">A Kazakh fairy-tale adventure with A* pathfinding, minimax battles and a Gemini advisor</span>
+            <span class="demo-meta">Python · Gemini</span>
+            <span class="demo-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://tleukhanov.me/casino_including/" target="_blank" rel="noopener">
+            <span class="demo-name">Lucky Campus</span>
+            <span class="demo-desc">A slot machine whose entire paytable and RTP run as Python in the browser</span>
+            <span class="demo-meta">Pyodide · WebAssembly</span>
+            <span class="demo-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://tleukhanov.me/study_including_ai/" target="_blank" rel="noopener">
+            <span class="demo-name">AI-2 trainer</span>
+            <span class="demo-desc">Five ML topics, 33 worked problems and 56 quiz questions with instant checking</span>
+            <span class="demo-meta">Vanilla JS · no build</span>
+            <span class="demo-arrow">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://tleukhanov.me/ai_qairu_manga/" target="_blank" rel="noopener">
+            <span class="demo-name">QAIRU manga</span>
+            <span class="demo-desc">A nine-page AI course drawn as a manga: from the Turing test to reinforcement learning</span>
+            <span class="demo-meta">HTML · 9 pages</span>
+            <span class="demo-arrow">↗</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="stack">
+    <div class="container">
+      <header class="section-head">
+        <p class="section-kicker">06 / Toolbox</p>
+        <h2>What I reach for</h2>
+      </header>
+
+      <div class="stack-grid">
+        <div>
+          <h3>Languages</h3>
+          <ul class="tags"><li>Python</li><li>TypeScript</li><li>SQL</li><li>Bash</li></ul>
+        </div>
+        <div>
+          <h3>Backend</h3>
+          <ul class="tags"><li>FastAPI</li><li>aiogram</li><li>SQLAlchemy</li><li>Alembic</li><li>Next.js</li></ul>
+        </div>
+        <div>
+          <h3>AI / ML</h3>
+          <ul class="tags"><li>OpenAI-compatible APIs</li><li>RAG</li><li>Embeddings</li><li>Prompt engineering</li><li>scikit-learn</li><li>XGBoost</li><li>CatBoost</li><li>ONNX Runtime</li></ul>
+        </div>
+        <div>
+          <h3>Data &amp; delivery</h3>
+          <ul class="tags"><li>PostgreSQL</li><li>SQLite</li><li>Docker</li><li>GitHub Actions</li><li>Heroku</li><li>systemd</li><li>pytest</li><li>ruff</li></ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="contact" id="contact">
-    <div class="availability">Открыт к стажировкам и junior-позициям</div>
-    <h2>Build. Learn.<br><span>Understand.</span></h2>
-    <div class="contact-links">
-      <a href="https://t.me/Napaleonwww" target="_blank" rel="noopener">✈ @Napaleonwww ↗</a>
-      <a href="mailto:tleukhanov0409@mail.ru">✉ tleukhanov0409@mail.ru ↗</a>
-      <a href="https://github.com/Tleukhanov" target="_blank" rel="noopener">🐙 github.com/Tleukhanov ↗</a>
+    <div class="container contact-inner">
+      <p class="section-kicker">07 / Contact</p>
+      <h2>Let's build something<br><em>that ships.</em></h2>
+      <p class="contact-lead">Open to junior AI/ML engineering and internship roles. Astana, remote-friendly.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:tleukhanov0409@mail.ru">tleukhanov0409@mail.ru</a>
+        <a class="btn" href="https://t.me/Napaleonwww" target="_blank" rel="noopener">@Napaleonwww</a>
+        <a class="btn" href="https://github.com/Tleukhanov" target="_blank" rel="noopener">github.com/Tleukhanov</a>
+      </div>
     </div>
-    <p class="contact-note">Astana / remote</p>
   </section>
 </main>
 
-<footer class="site-container site-footer"><span>© <span id="year"></span> Ералы Тлеуханов</span><a href="#top">Наверх ↑</a></footer>
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year">2026</span> Yeraly Tleukhanov</span>
+    <span class="footer-motto">Build. Learn. Understand.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
 
-<script src="app.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yeraly Tleukhanov",
+  "jobTitle": "AI Engineer",
+  "url": "https://tleukhanov.me/",
+  "email": "mailto:tleukhanov0409@mail.ru",
+  "address": { "@type": "PostalAddress", "addressLocality": "Astana", "addressCountry": "KZ" },
+  "sameAs": ["https://github.com/Tleukhanov", "https://t.me/Napaleonwww"],
+  "knowsAbout": ["Python", "FastAPI", "LLM", "RAG", "PostgreSQL", "Machine Learning"]
+}
+</script>
+<script src="app.js?v=20261210c"></script>
 </body>
 </html>
