@@ -472,6 +472,7 @@ code {
   color: var(--green-2);
 }
 .card-link:hover { color: var(--brass); }
+.card-link + .card-link { margin-top: 4px; }
 
 /* Featured dark card */
 
